@@ -8,26 +8,15 @@ const pageTitle = document.getElementById("page-title");
 const scorePanel = document.getElementById("score-panel");
 const progressSection = document.getElementById("progress-section");
 
-const examFiles = [
-  "(station master)(basic science & mathematics).json",
-  "(station master)(data analysis & interpretation).json",
-];
-const exams = [];
-examFiles.forEach((fileName) => {
-  const match = fileName.match(/^\((.+)\)\((.+)\)\.json$/);
-  if (!match) {
-    throw new Error(`Invalid exam filename: ${fileName}`);
-  }
+const questionsDirectoryUrl =
+  "https://api.github.com/repos/babymath/babymath.github.io/contents/questions?ref=main";
+const shortNames = {
+  sm: "station master",
+  bsm: "basic science & mathematics",
+  dai: "data analysis & interpretation",
+};
 
-  let exam = exams.find((item) => item.name === match[1]);
-  if (!exam) {
-    exam = { name: match[1], topics: [] };
-    exams.push(exam);
-  }
-
-  exam.topics.push({ name: match[2], fileName });
-});
-
+let exams = [];
 let questions = [];
 let answers = [];
 let currentIndex = 0;
@@ -104,9 +93,7 @@ async function startExam(exam, topic) {
   quizCard.innerHTML = '<p class="loading">Loading questions...</p>';
 
   try {
-    const response = await fetch(
-      `questions/${encodeURIComponent(topic.fileName)}`
-    );
+    const response = await fetch(topic.url);
     if (!response.ok) {
       throw new Error(`Could not load questions (${response.status})`);
     }
@@ -132,6 +119,68 @@ async function startExam(exam, topic) {
     document.getElementById("back-to-topics").addEventListener("click", () => {
       renderTopicSelection(exam);
     });
+  }
+}
+
+async function loadExams() {
+  quizCard.innerHTML = '<p class="loading">Loading exams...</p>';
+
+  try {
+    const response = await fetch(questionsDirectoryUrl);
+    if (!response.ok) {
+      throw new Error(`Could not load exam files (${response.status})`);
+    }
+
+    const files = await response.json();
+    if (!Array.isArray(files)) {
+      throw new Error("The questions directory response is invalid.");
+    }
+
+    const examsByName = new Map();
+    files.forEach((file) => {
+      const match =
+        file.type === "file" && typeof file.name === "string"
+          ? file.name.match(/^([a-z]+)_([a-z]+)_\d+\.json$/)
+          : null;
+      if (
+        !match ||
+        typeof file.download_url !== "string" ||
+        !shortNames[match[1]] ||
+        !shortNames[match[2]]
+      ) {
+        return;
+      }
+
+      const examName = shortNames[match[1]];
+      let exam = examsByName.get(examName);
+      if (!exam) {
+        exam = { name: examName, topics: [] };
+        examsByName.set(examName, exam);
+      }
+
+      exam.topics.push({
+        name: shortNames[match[2]],
+        fileName: file.name,
+        url: file.download_url,
+      });
+    });
+
+    exams = Array.from(examsByName.values());
+    if (exams.length === 0) {
+      throw new Error(
+        "No exam files found. Name files as exam_topic_number.json."
+      );
+    }
+
+    renderExamSelection();
+  } catch (error) {
+    quizCard.innerHTML = `
+      <p class="error">${escapeHtml(error.message)}</p>
+      <button id="retry-exams" class="action-button" type="button">Retry</button>
+    `;
+    document
+      .getElementById("retry-exams")
+      .addEventListener("click", loadExams);
   }
 }
 
@@ -319,4 +368,4 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
-renderExamSelection();
+loadExams();
