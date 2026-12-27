@@ -1,0 +1,152 @@
+[
+  {
+    "question": "If a station records 120, 150, 180, 140, and 160 passengers on five consecutive days, what is the average number of passengers per day?",
+    "options": ["145", "150", "155", "160"],
+    "answer": "150"
+  },
+  {
+    "question": "In a pie chart showing railway budget allocation, if 'Track Maintenance' takes up 25% of the total budget, what is the central angle of that sector?",
+    "options": ["45°", "60°", "90°", "120°"],
+    "answer": "90°"
+  },
+  {
+    "question": "A train's monthly ticket revenue increased from Rs. 40,000 in January to Rs. 50,000 in February. What is the percentage increase?",
+    "options": ["20%", "25%", "30%", "35%"],
+    "answer": "25%"
+  },
+  {
+    "question": "Given the dataset of train delays in minutes: 10, 15, 20, 15, 30, 15, 25, what is the mode?",
+    "options": ["10", "15", "20", "25"],
+    "answer": "15"
+  },
+  {
+    "question": "Find the median of the following number of freight wagons: 12, 18, 10, 24, 16, 20, 14.",
+    "options": ["14", "16", "18", "20"],
+    "answer": "16"
+  },
+  {
+    "question": "In a table, if 200 tickets are sold for Sleeper class and 300 tickets for AC class, what is the ratio of Sleeper to AC tickets?",
+    "options": ["1:2", "2:3", "3:2", "2:5"],
+    "answer": "2:3"
+  },
+  {
+    "question": "What is the range of the following daily train counts at a junction: 42, 38, 55, 49, 61, 40?",
+    "options": ["19", "21", "23", "25"],
+    "answer": "23"
+  },
+  {
+    "question": "If the total number of passengers in 2024 was 800 and it decreased by 15% in 2025, how many passengers traveled in 2025?",
+    "options": ["660", "680", "700", "720"],
+    "answer": "680"
+  },
+  {
+    "question": "In a bar graph, 1 unit on the Y-axis represents 500 tickets. If a bar reaches 7.5 units, how many tickets does it represent?",
+    "options": ["3,250", "3,500", "3,750", "4,000"],
+    "answer": "3,750"
+  },
+  {
+    "question": "A pie chart divides a total of 1,200 railway staff into four departments. If the angle for the Operations department is 120°, how many staff are in Operations?",
+    "options": ["300", "400", "450", "600"],
+    "answer": "400"
+  },
+  {
+    "question": "The number of delayed trains over 4 weeks is 8, 12, 16, and 4. What is the percentage of total delays that occurred in the 3rd week?",
+    "options": ["30%", "35%", "40%", "45%"],
+    "answer": "40%"
+  },
+  {
+    "question": "If the average weight of 10 luggage bags is 15 kg and one bag of 25 kg is removed, what is the new average weight of the remaining 9 bags?",
+    "options": ["13.5 kg", "13.89 kg", "14 kg", "14.25 kg"],
+    "answer": "13.89 kg"
+  },
+  {
+    "question": "In a frequency distribution, the number of express trains is 18, 22, 26, and 30 over four quarters. By what percentage did the count grow from Q1 to Q4?",
+    "options": ["50%", "60%", "66.67%", "75%"],
+    "answer": "66.67%"
+  },
+  {
+    "question": "If the variance of a dataset of arrival times is 16, what is the standard deviation?",
+    "options": ["2", "4", "8", "256"],
+    "answer": "4"
+  },
+  {
+    "question": "In a survey of 500 commuters, 60% use local trains, 25% use buses, and the rest walk. How many commuters walk?",
+    "options": ["65", "75", "85", "100"],
+    "answer": "75"
+  },
+  {
+    "question": "A train's fuel consumption for 3 trips was 450 L, 520 L, and 530 L. What is the total fuel consumed?",
+    "options": ["1,400 L", "1,450 L", "1,500 L", "1,550 L"],
+    "answer": "1,500 L"
+  },
+  {
+    "question": "Which type of chart is best suited to show the trend of monthly railway passenger traffic over 5 years?",
+    "options": ["Pie chart", "Line graph", "Scatter plot", "Venn diagram"],
+    "answer": "Line graph"
+  },
+  {
+    "question": "If Platform 1 handles 40% of a station's 250 daily trains, how many trains use Platform 1?",
+    "options": ["80", "90", "100", "110"],
+    "answer": "100"
+  },
+  {
+    "question": "In a two-year comparison, freight volume rose from 200 tons to 260 tons in Year 2. If it rises by the same absolute amount in Year 3, what will the volume be in Year 3?",
+    "options": ["300 tons", "310 tons", "320 tons", "338 tons"],
+    "answer": "320 tons"
+  },
+  {
+    "question": "What is the median of the even dataset: 5, 8, 12, 16, 20, 24?",
+    "options": ["12", "14", "15", "16"],
+    "answer": "14"
+  },
+  {
+    "question": "If the ratio of male to female passengers on a train is 5:3 and there are 240 total passengers, how many female passengers are there?",
+    "options": ["60", "80", "90", "150"],
+    "answer": "90"
+  },
+  {
+    "question": "A data table shows revenue for Q1 = Rs. 1.2 lakh, Q2 = Rs. 1.5 lakh, Q3 = Rs. 1.8 lakh, and Q4 = Rs. 1.5 lakh. What is the average quarterly revenue?",
+    "options": ["Rs. 1.4 lakh", "Rs. 1.5 lakh", "Rs. 1.6 lakh", "Rs. 1.75 lakh"],
+    "answer": "Rs. 1.5 lakh"
+  },
+  {
+    "question": "In a pie chart, two categories account for 35% and 45% of the total. What central angle remains for the rest of the chart?",
+    "options": ["36°", "54°", "72°", "90°"],
+    "answer": "72°"
+  },
+  {
+    "question": "If a station's on-time performance was 80% in Month 1 (out of 50 trains) and 90% in Month 2 (out of 50 trains), how many total trains were on time across both months?",
+    "options": ["80", "85", "90", "95"],
+    "answer": "85"
+  },
+  {
+    "question": "Find the mean of the first five positive multiples of 4.",
+    "options": ["8", "10", "12", "14"],
+    "answer": "12"
+  },
+  {
+    "question": "If ticket sales drop from 500 to 400, what is the percentage decrease?",
+    "options": ["15%", "20%", "25%", "30%"],
+    "answer": "20%"
+  },
+  {
+    "question": "Which measure of central tendency is most affected by extreme outliers in a dataset?",
+    "options": ["Mean", "Median", "Mode", "All are equally affected"],
+    "answer": "Mean"
+  },
+  {
+    "question": "In a bar chart, the height of Bar A is 40 and Bar B is 50. Bar A is what percentage of Bar B?",
+    "options": ["75%", "80%", "85%", "90%"],
+    "answer": "80%"
+  },
+  {
+    "question": "If the probability of a train arriving late is 0.15, what is the probability that it arrives on time?",
+    "options": ["0.75", "0.80", "0.85", "0.90"],
+    "answer": "0.85"
+  },
+  {
+    "question": "A station sold 300 tickets on Monday, 450 on Tuesday, and 350 on Wednesday. On which day were ticket sales 50% higher than Monday?",
+    "options": ["Monday", "Tuesday", "Wednesday", "None of these"],
+    "answer": "Tuesday"
+  }
+]
