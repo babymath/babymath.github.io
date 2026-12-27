@@ -10,17 +10,22 @@ const progressSection = document.getElementById("progress-section");
 
 const examFiles = [
   "(station master)(basic science & mathematics).json",
+  "(station master)(data analysis & interpretation).json",
 ];
-const exams = examFiles.map((fileName) => {
+const exams = [];
+examFiles.forEach((fileName) => {
   const match = fileName.match(/^\((.+)\)\((.+)\)\.json$/);
   if (!match) {
     throw new Error(`Invalid exam filename: ${fileName}`);
   }
 
-  return {
-    name: match[1],
-    topics: [{ name: match[2], fileName }],
-  };
+  let exam = exams.find((item) => item.name === match[1]);
+  if (!exam) {
+    exam = { name: match[1], topics: [] };
+    exams.push(exam);
+  }
+
+  exam.topics.push({ name: match[2], fileName });
 });
 
 let questions = [];
