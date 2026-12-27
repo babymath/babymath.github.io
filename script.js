@@ -140,7 +140,7 @@ async function loadExams() {
     files.forEach((file) => {
       const match =
         file.type === "file" && typeof file.name === "string"
-          ? file.name.match(/^([a-z]+)_([a-z]+)_\d+\.json$/)
+          ? file.name.match(/^([a-z]+)_([a-z]+)_(\d+)\.json$/)
           : null;
       if (
         !match ||
@@ -160,8 +160,21 @@ async function loadExams() {
 
       exam.topics.push({
         name: shortNames[match[2]],
+        fileNumber: match[3],
         fileName: file.name,
         url: file.download_url,
+      });
+    });
+
+    examsByName.forEach((exam) => {
+      const topicCounts = new Map();
+      exam.topics.forEach((topic) => {
+        topicCounts.set(topic.name, (topicCounts.get(topic.name) ?? 0) + 1);
+      });
+      exam.topics.forEach((topic) => {
+        if (topicCounts.get(topic.name) > 1) {
+          topic.name = `${topic.name} (Set ${topic.fileNumber})`;
+        }
       });
     });
 
