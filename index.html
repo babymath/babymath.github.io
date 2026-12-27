@@ -10,16 +10,16 @@
     <main class="quiz-app">
       <header class="quiz-header">
         <div>
-          <p class="eyebrow">Practice Test</p>
-          <h1>Basic Science &amp; Mathematics</h1>
+          <p id="page-eyebrow" class="eyebrow">Practice Test</p>
+          <h1 id="page-title">Choose an exam</h1>
         </div>
-        <div class="score" aria-label="Score">
+        <div id="score-panel" class="score" aria-label="Score" hidden>
           <span>Score</span>
           <strong id="score">0</strong>
         </div>
       </header>
 
-      <section class="progress-section" aria-label="Quiz progress">
+      <section id="progress-section" class="progress-section" aria-label="Quiz progress" hidden>
         <div class="progress-copy">
           <span id="progress-label">Question 1 of 30</span>
           <span id="progress-percent">0%</span>
@@ -30,7 +30,6 @@
       </section>
 
       <section id="quiz-card" class="quiz-card" aria-live="polite">
-        <p id="loading" class="loading">Loading questions...</p>
       </section>
     </main>
 
