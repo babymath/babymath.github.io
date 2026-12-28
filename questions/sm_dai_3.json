@@ -1,0 +1,152 @@
+[
+  {
+    "question": "A station handled 240, 310, 180, 270, and 300 passengers over five days. What is the average number of passengers per day?",
+    "options": ["250", "260", "270", "280"],
+    "answer": "260"
+  },
+  {
+    "question": "The parcel bookings for seven days were 14, 9, 17, 12, 20, 15, and 11. What is the median?",
+    "options": ["12", "14", "15", "17"],
+    "answer": "14"
+  },
+  {
+    "question": "Platform announcements per hour were recorded as 6, 8, 6, 9, 6, 7, and 8. What is the mode?",
+    "options": ["6", "7", "8", "9"],
+    "answer": "6"
+  },
+  {
+    "question": "Daily goods trains at a junction were 34, 41, 28, 52, 37, and 45. What is the range?",
+    "options": ["20", "22", "24", "26"],
+    "answer": "24"
+  },
+  {
+    "question": "In a railway budget pie chart, the Security sector is 18% of the total. What is its central angle?",
+    "options": ["54°", "64.8°", "72°", "90°"],
+    "answer": "64.8°"
+  },
+  {
+    "question": "A pie chart represents 720 railway staff. If the Ticketing sector has a central angle of 150°, how many staff are in Ticketing?",
+    "options": ["250", "300", "320", "360"],
+    "answer": "300"
+  },
+  {
+    "question": "In a bar graph, 1 unit on the Y-axis represents 250 passengers. A bar reaches 6.4 units. How many passengers does it represent?",
+    "options": ["1,500", "1,600", "1,650", "1,700"],
+    "answer": "1,600"
+  },
+  {
+    "question": "Which chart is most suitable for showing the trend of monthly passenger traffic over six months?",
+    "options": ["Pie chart", "Line graph", "Scatter plot", "Pictograph"],
+    "answer": "Line graph"
+  },
+  {
+    "question": "Monthly ticket revenue rose from Rs. 25,000 to Rs. 30,000. What is the percentage increase?",
+    "options": ["15%", "20%", "25%", "30%"],
+    "answer": "20%"
+  },
+  {
+    "question": "The number of accidents decreased from 80 to 68. What is the percentage decrease?",
+    "options": ["10%", "12%", "15%", "18%"],
+    "answer": "15%"
+  },
+  {
+    "question": "Out of 480 passenger complaints, 84 were about cleanliness. What percentage of complaints were about cleanliness?",
+    "options": ["15%", "17.5%", "18%", "20%"],
+    "answer": "17.5%"
+  },
+  {
+    "question": "A station sold 360 reserved tickets and 540 unreserved tickets. What is the ratio of reserved to unreserved tickets?",
+    "options": ["1:2", "2:3", "3:2", "3:5"],
+    "answer": "2:3"
+  },
+  {
+    "question": "The ratio of male to female passengers on a train is 7:5, and there are 360 passengers in total. How many are female?",
+    "options": ["120", "150", "180", "210"],
+    "answer": "150"
+  },
+  {
+    "question": "Twenty luggage bags have an average weight of 12 kg, and thirty bags have an average weight of 17 kg. What is the combined average weight?",
+    "options": ["14 kg", "15 kg", "15.5 kg", "16 kg"],
+    "answer": "15 kg"
+  },
+  {
+    "question": "The average delay of 12 trains is 18 minutes. If one train with a 42-minute delay is removed, what is the new average delay of the remaining trains?",
+    "options": ["15.8 min", "16.0 min", "16.2 min", "17.0 min"],
+    "answer": "15.8 min"
+  },
+  {
+    "question": "If the variance of a dataset of arrival times is 25, what is the standard deviation?",
+    "options": ["2.5", "5", "10", "25"],
+    "answer": "5"
+  },
+  {
+    "question": "The probability that a train arrives late is 0.08. What is the probability that it arrives on time?",
+    "options": ["0.08", "0.82", "0.92", "0.98"],
+    "answer": "0.92"
+  },
+  {
+    "question": "In a batch of 200 tickets, 5 are defective. If one ticket is selected at random, what is the probability that it is defective?",
+    "options": ["0.025", "0.05", "0.25", "0.5"],
+    "answer": "0.025"
+  },
+  {
+    "question": "A frequency table has class frequencies 5, 8, 12, and 10. What is the cumulative frequency after the third class?",
+    "options": ["20", "25", "30", "35"],
+    "answer": "25"
+  },
+  {
+    "question": "Quarterly revenue was Rs. 1.2 lakh, Rs. 1.5 lakh, Rs. 1.8 lakh, and Rs. 2.1 lakh. What is the total annual revenue?",
+    "options": ["Rs. 6.2 lakh", "Rs. 6.4 lakh", "Rs. 6.6 lakh", "Rs. 6.8 lakh"],
+    "answer": "Rs. 6.6 lakh"
+  },
+  {
+    "question": "The average of five numbers is 20. If the sum of four of them is 78, what is the fifth number?",
+    "options": ["18", "20", "22", "24"],
+    "answer": "22"
+  },
+  {
+    "question": "A table shows Q1 = Rs. 2.0 lakh, Q2 = Rs. 2.4 lakh, and Q3 = Rs. 2.9 lakh. What is the difference between Q3 and Q1?",
+    "options": ["Rs. 0.7 lakh", "Rs. 0.8 lakh", "Rs. 0.9 lakh", "Rs. 1.0 lakh"],
+    "answer": "Rs. 0.9 lakh"
+  },
+  {
+    "question": "In Month 1, 80% of 50 trains were on time. In Month 2, 90% of 60 trains were on time. How many trains were on time across both months?",
+    "options": ["84", "90", "94", "96"],
+    "answer": "94"
+  },
+  {
+    "question": "What is the mean of the first five positive multiples of 6?",
+    "options": ["15", "18", "20", "24"],
+    "answer": "18"
+  },
+  {
+    "question": "If 45 express trains represent 15% of the total trains, what is the total number of trains?",
+    "options": ["250", "300", "350", "400"],
+    "answer": "300"
+  },
+  {
+    "question": "Which measure of central tendency is most affected by extreme outliers in a dataset?",
+    "options": ["Mean", "Median", "Mode", "Range"],
+    "answer": "Mean"
+  },
+  {
+    "question": "In a bar chart, Bar A has height 36 and Bar B has height 48. Bar A is what percentage of Bar B?",
+    "options": ["60%", "70%", "75%", "80%"],
+    "answer": "75%"
+  },
+  {
+    "question": "What is the class mark of the class interval 40–50?",
+    "options": ["40", "45", "50", "55"],
+    "answer": "45"
+  },
+  {
+    "question": "Which measure of central tendency is most suitable for categorical data such as train types?",
+    "options": ["Mean", "Median", "Mode", "Range"],
+    "answer": "Mode"
+  },
+  {
+    "question": "If the probability that a train is late is 0.05, how many trains are expected to be late out of 400 trains?",
+    "options": ["10", "15", "20", "25"],
+    "answer": "20"
+  }
+]
